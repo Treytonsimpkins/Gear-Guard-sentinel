@@ -1,0 +1,10 @@
+{
+  "name": "Gear Guardian",
+  "description": "AI-powered security guardian that watches your belongings with computer vision, speaks verbal warnings, and sends instant push notifications.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
